@@ -1,2 +1,0 @@
-Welcome to the Easy-blog
-新计划(试验): 近期将博客迁移到GitHub上来(部分), 原博客会使用API进行着重展示的重构 : )
